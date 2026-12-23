@@ -1,6 +1,6 @@
 # Home Care Visit Scheduler: Demo Plan
 
-Status: approved. Step 1 is in progress.
+Status: approved. Step 1 is complete.
 
 - Local folder: `scheduling-demo`
 - Public GitHub repo: `scheduling-tool`
@@ -152,7 +152,7 @@ New locations have no saved distance. The demo will use an estimate for them and
 
 ## 10. Demo data
 
-- 500 fake caregivers, about 400 fake patients, and about 100 visits per weekday.
+- 500 fake caregivers, 477 fake patients, and about 100 visits per weekday.
 - Daily mix: roughly 80 weekly visits, 10 follow-ups and 10 intakes.
 - Fictional names and reserved `555-01xx` phone numbers.
 

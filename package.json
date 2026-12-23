@@ -1,0 +1,30 @@
+{
+  "name": "scheduling-tool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "start:demo": "node scripts/setup.ts && next start",
+    "db:reset": "node scripts/setup.ts --reset",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "postgres": "4.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.4",
+    "d3-geo": "3.1.2",
+    "topojson-client": "3.1.0",
+    "typescript": "^5.9.0",
+    "us-atlas": "3.0.1"
+  }
+}
